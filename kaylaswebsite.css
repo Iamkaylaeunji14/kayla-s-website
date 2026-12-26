@@ -17,7 +17,6 @@ body {
     gap: 10px;
     flex-direction: row;
     justify-content: space-between;
-    margin: 20px;
     padding: 20px;
 }
 
@@ -50,6 +49,12 @@ body {
     border: 1px solid #9881FF;
     padding: 20px;
     background-color: #9881FF;
+
+}
+
+#blogpic {
+    width: 100%;
+    height: auto;
 }
 
 .saiki {
@@ -91,4 +96,18 @@ nav a {
 
 nav a:hover {
     color: #f4a4f5;
+}
+
+.abtme {
+    border: 1px solid #9881FF;
+    padding: 10px;
+    background-color: #9881FF;
+    text-align: center;
+}
+
+.status {
+    border: 1px solid #9881FF;
+    padding: 10px;
+    background-color: #9881FF;
+    text-align: center;
 }
