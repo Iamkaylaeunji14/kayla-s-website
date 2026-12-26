@@ -4,3 +4,12 @@ body {
     background-position: center;
 }
 
+.content {
+background-color: rgb(152, 129, 255 / 0.5);
+}
+
+.blog {
+    border: 1px solid #9881FF;
+    padding: 20px;
+    background-color: #9881FF;
+}
