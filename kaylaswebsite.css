@@ -2,14 +2,17 @@ body {
     background-image: url('assets/galaxy.jpg');
     background-size: cover;
     background-position: center;
+    font-family: pixelify-sans, sans-serif;
+    color: white;
 }
 
 .header {
     text-align: center;
+    padding: 20px;
 }
 
 .content {
-    background-color: rgb(152, 129, 255 / 0.5);
+    background-color: rgb(244, 164, 255, 0.5);
     display: flex;
     gap: 10px;
     flex-direction: row;
@@ -37,6 +40,12 @@ body {
     background-color: #9881FF;
 }
 
+.bmo {
+    border: 1px solid #9881FF;
+    padding: 10px;
+    background-color: #9881FF;
+}
+
 .blog {
     border: 1px solid #9881FF;
     padding: 20px;
@@ -47,4 +56,39 @@ body {
     border: 1px solid #9881FF;
     padding: 10px;
     background-color: #9881FF;
+}
+
+.navbar {
+    background-color: #9881FF;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+    list-style: none;
+    border: 1px dashed white; 
+
+}
+
+nav li {
+    border-bottom: 1px dashed white;
+}
+
+nav li:last-child {
+    border-bottom: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin: 10px;   
+}
+
+nav a:hover {
+    color: #f4a4f5;
 }
