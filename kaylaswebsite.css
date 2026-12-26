@@ -4,14 +4,46 @@ body {
     background-position: center;
 }
 
+.header {
+    text-align: center;
+}
+
 .content {
     background-color: rgb(152, 129, 255 / 0.5);
     display: flex;
     flex-direction: row;
+    justify-content: space-between;
+    margin: 20px;
+    padding: 20px;
+}
+
+.leftsidebar {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cupcake {
+    border: 1px solid #9881FF;
+    padding: 10px;
+    background-color: #9881FF;
+}
+
+.contact {
+    border: 1px solid #9881FF;
+    padding: 10px;
+    background-color: #9881FF;
 }
 
 .blog {
     border: 1px solid #9881FF;
     padding: 20px;
+    background-color: #9881FF;
+}
+
+.saiki {
+    border: 1px solid #9881FF;
+    padding: 10px;
     background-color: #9881FF;
 }
